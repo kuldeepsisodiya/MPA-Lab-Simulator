@@ -12,7 +12,7 @@ Keil A51 and EMU8086 syntax · runs in the browser · works offline</p>
 Switch with the **Mode** dropdown in the toolbar or **Ctrl/⌘ + Shift + M**. Each mode keeps its own workspace.
 
 - **Practical** (default): write or paste a program, then **Build, Step or Run** it.
-- **Reader**: aim, theory, reference program, expected output and viva questions for all 15 experiments, plus a question solver that writes a program from a typed question.
+- **Reader**: aim, theory, reference program, expected output and viva questions for all 16 experiments, plus a question solver that writes a program from a typed question.
 
 ## Practical mode
 
@@ -28,7 +28,7 @@ Switch with the **Mode** dropdown in the toolbar or **Ctrl/⌘ + Shift + M**. Ea
 | Folder | Experiments |
 |---|---|
 | [`8086/`](8086) | Exp 2–6: arithmetic, 16-bit add, 2's complement, factorial, binary→Gray |
-| [`8051/`](8051) | Exp 7–15: LED blink (C), addressing modes, register banks, stack, divide, loops, counter |
+| [`8051/`](8051) | Exp 7–16: LED blink (C), addressing modes, register banks, stack, divide, loops, counter, factorial |
 
 ## Use offline
 
